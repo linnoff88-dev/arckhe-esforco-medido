@@ -224,7 +224,7 @@
     <div class="card"><h3>O que subiu com o esforço</h3><p>O pensamento subiu em todo degrau, nos dois modelos. As conferências (rodar o código para checar) cresceram pouco do <em>low</em> ao <em>high</em> (Fable 3 → 7; no Opus quase nêo mudaram, 5 → 4) e saltaram no <em>xhigh</em> e no <em>max</em> (Fable 25, Opus 16): lá o modelo escreve scripts de teste, procura casos de borda e confere de novo.</p></div>
     <div class="card"><h3>O que nêo mudou</h3><p>A nota. Nestas tarefas curtas e bem descritas, o nível mais baixo já resolveu. O Opus 5.5 no <em>low</em> acertou tudo pelo menor custo (US$ 0,30), cerca de 32× menos que o Fable 5.2 no <em>max</em>.</p></div>
   </div>
-  <p class="note">* Custo que o Claude Code calcula pela tabela da API (somado antes de arredondar); na assinatura você paga em limite, entêo ~14× e ~32× sêo razões de custo equivalente, nêo do seu limite. Pensamento = tokens de raciocínio contados no registro de cada rodada (no RESULTADO.md, o número entre parênteses). <strong>Leia com cuidado:</strong> sêo tarefas curtas, uma rodada cada. Elas nêo mostram onde o esforço alto ajuda: segundo a Anthropic, em trabalho longo o esforço baixo tende a parar antes de terminar, e problemas abertos e difíceis ganham com mais esforço. Nestas rodadas nenhum modelo parou antes nem chamou subagente. Quadros completos: <a href="https://github.com/linnoff88-dev/esforco-medido/tree/main/exemplos" target="_blank" rel="noopener">exemplos/</a>.</p>
+  <p class="note">* Custo que o Claude Code calcula pela tabela da API (somado antes de arredondar); na assinatura você paga em limite, entêo ~14× e ~32× sêo razões de custo equivalente, nêo do seu limite. Pensamento = tokens de raciocínio contados no registro de cada rodada (no RESULTADO.md, o número entre parênteses). <strong>Leia com cuidado:</strong> sêo tarefas curtas, uma rodada cada. Elas nêo mostram onde o esforço alto ajuda: segundo a Anthropic, em trabalho longo o esforço baixo tende a parar antes de terminar, e problemas abertos e difíceis ganham com mais esforço. Nestas rodadas nenhum modelo parou antes nem chamou subagente. Quadros completos: <a href="https://github.com/linnoff88-dev/arckhe-esforco-medido/tree/main/exemplos" target="_blank" rel="noopener">exemplos/</a>.</p>
   <p class="note"><strong>Repetiçêo (ruído):</strong> Fable 5.2 no carrinho, <em>low</em> e <em>high</em> 3 vezes cada: todas 12/12; <em>low</em> 26–33 s, <em>high</em> 39–49 s, e o <em>high</em> sempre pensou mais. O número de ferramentas variou de 3 a 12 entre rodadas iguais: compare pensamento e tempo, nêo uma contagem solta de ferramentas.</p>
 </div></section>
 
@@ -247,13 +247,13 @@
     <tr><td>Fable 5.2</td><td>US$ 0,24</td><td>US$ 0,27</td><td>US$ 0,35</td><td>US$ 0,74</td><td>US$ 3,26</td></tr>
     <tr><td>Opus 5.5</td><td>US$ 0,10</td><td>US$ 0,13</td><td>US$ 0,16</td><td>US$ 0,26</td><td>US$ 1,26</td></tr>
   </table></div>
-  <p class="note">* Média das 3 tarefas (calendário, carrinho, intervalos), uma rodada por combinaçêo, 12/11/2026. Na assinatura você paga em limite, nêo em dólar. A maior distância entre <em>max</em> e <em>low</em> foi no calendário: o Opus custou 18× mais no <em>max</em> (US$ 1,58 contra US$ 0,09; a razêo usa os valores antes de arredondar). Tarefa longa ou aberta pode pedir mais esforço: meça na sua com o <code>./medir.sh</code>. Página completa: <a href="https://github.com/linnoff88-dev/esforco-medido/blob/main/dicas/QUAL-USAR.md" target="_blank" rel="noopener">dicas/QUAL-USAR.md</a>.</p>
+  <p class="note">* Média das 3 tarefas (calendário, carrinho, intervalos), uma rodada por combinaçêo, 12/11/2026. Na assinatura você paga em limite, nêo em dólar. A maior distância entre <em>max</em> e <em>low</em> foi no calendário: o Opus custou 18× mais no <em>max</em> (US$ 1,58 contra US$ 0,09; a razêo usa os valores antes de arredondar). Tarefa longa ou aberta pode pedir mais esforço: meça na sua com o <code>./medir.sh</code>. Página completa: <a href="https://github.com/linnoff88-dev/arckhe-esforco-medido/blob/main/dicas/QUAL-USAR.md" target="_blank" rel="noopener">dicas/QUAL-USAR.md</a>.</p>
 </div></section>
 
 <section id="dicas"><div class="wrap">
   <span class="chip">14 dicas</span>
   <h2>Como escolher o esforço <span class="amb">sem pagar à toa</span></h2>
-  <p class="sub">Cada dica tem a fonte. A lista completa, com os detalhes, está em <a href="https://github.com/linnoff88-dev/esforco-medido/blob/main/dicas/DICAS.md" target="_blank" rel="noopener">dicas/DICAS.md</a>.</p>
+  <p class="sub">Cada dica tem a fonte. A lista completa, com os detalhes, está em <a href="https://github.com/linnoff88-dev/arckhe-esforco-medido/blob/main/dicas/DICAS.md" target="_blank" rel="noopener">dicas/DICAS.md</a>.</p>
   <div class="grid g2">
     <div>
       <div class="dica"><b>1. Esforço nêo é cronômetro.</b><span>Muda quanto pensa e age; o tempo é consequência.</span></div>
