@@ -1,6 +1,6 @@
 # esfuerzo medido
 
-[![esfuerzo medido](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-esforco-medido/
+[![esfuerzo medido](https://linnoff88-dev.github.io/arckhe-esforco-medido/guia/)](https://linnoff88-dev.github.io/arckhe-esforco-medido/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -82,7 +82,7 @@ Crea `tarefas/<nome>/` con `projeto/` (el código que recibe el modelo), `pedido
 
 ## Kit hermano
 
-[esfuerzo certo](https://github.com/linnoff88-dev/esforco-certo): audita con qué modelo y nivel de esfuerzo se ejecuta cada parte de tu proyecto y compara dos niveles en un trabajo tuyo (`ab.sh`).
+[esfuerzo certo](https://github.com/linnoff88-dev/arckhe-esforco-certo): audita con qué modelo y nivel de esfuerzo se ejecuta cada parte de tu proyecto y compara dos niveles en un trabajo tuyo (`ab.sh`).
 
 ## Licencia
 

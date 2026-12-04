@@ -95,7 +95,7 @@ digitaria) e `oculto/checar.py <pasta>` imprimindo `NOTA n/total`. Rode `./medir
 
 ## Kit irmão
 
-[esforço certo](https://github.com/linnoff88-dev/esforco-certo): audita em que modelo e esforço cada parte do seu projeto
+[esforço certo](https://github.com/linnoff88-dev/arckhe-esforco-certo): audita em que modelo e esforço cada parte do seu projeto
 roda e compara dois níveis num trabalho seu (`ab.sh`).
 
 ## Licença

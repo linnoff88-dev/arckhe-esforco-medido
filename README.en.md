@@ -1,6 +1,6 @@
 # effort measured
 
-[![effort measured](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-esforco-medido/
+[![effort measured](https://linnoff88-dev.github.io/arckhe-esforco-medido/guia/)](https://linnoff88-dev.github.io/arckhe-esforco-medido/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -94,7 +94,7 @@ would type it), and `oculto/checar.py <folder>` that prints `NOTA n/total`. Run 
 
 ## Related kit
 
-[effort right](https://github.com/linnoff88-dev/esforco-certo): audits which model and effort level each part of your project
+[effort right](https://github.com/linnoff88-dev/arckhe-esforco-certo): audits which model and effort level each part of your project
 runs on, and compares two levels on your own work (`ab.sh`).
 
 ## License
